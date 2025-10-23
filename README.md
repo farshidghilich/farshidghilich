@@ -65,7 +65,7 @@
 ### 🌐 Connect with Me
 <p align="center">
   <a href="mailto:farshidghilich.paya@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40"/></a>
-  <a href="www.linkedin.com/in/farshid-ghlich-khani"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
+  <a href="https://linkedin.com/in/farshid-ghlich-khani"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
   <a href="https://github.com/farshidghilich"><img src="https://skillicons.dev/icons?i=github" height="40"/></a>
 </p>
 
