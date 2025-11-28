@@ -79,7 +79,7 @@
     <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
   </a>
   <a href="https://t.me/farshid_khani">
-    <img src="https://skillicons.dev/icons?i=telegram" height="40" alt="Telegram" />
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/instagram.svg" height="40" width="40" alt="Instagram" />
   </a>
   <a href="https://instagram.com/farshid_.khani">
     <img src="https://skillicons.dev/icons?i=instagram" height="40" alt="Instagram" />
