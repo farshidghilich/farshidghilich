@@ -69,10 +69,23 @@
 ### 🌐 Connect with Me
 
 <p align="center">
-  <a href="mailto:farshidghilich.paya@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" /></a>
-  <a href="https://linkedin.com/in/farshid-ghlich-khani"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>
-  <a href="https://github.com/farshidghilich"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" /></a>
+  <a href="mailto:farshidghilich.paya@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/farshid-ghlich-khani">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/farshidghilich">
+    <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
+  </a>
+  <a href="https://t.me/farshid_khani">
+    <img src="https://skillicons.dev/icons?i=telegram" height="40" alt="Telegram" />
+  </a>
+  <a href="https://instagram.com/farshid_.khani">
+    <img src="https://skillicons.dev/icons?i=instagram" height="40" alt="Instagram" />
+  </a>
 </p>
+
 
 ---
 
