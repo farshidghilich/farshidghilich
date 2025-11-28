@@ -69,19 +69,19 @@
 ### 🌐 Connect with Me
 
 <p align="center">
-  <a href="mailto:farshidghilich.paya@gmail.com">
+  <a style="text-decoration: none; margin: 0 6px;" href="mailto:farshidghilich.paya@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/farshid-ghlich-khani">
+  <a style="text-decoration: none; margin: 0 6px;" href="https://linkedin.com/in/farshid-ghlich-khani">
     <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/farshidghilich">
+  <a style="text-decoration: none; margin: 0 6px;" href="https://github.com/farshidghilich">
     <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
   </a>
-  <a href="https://t.me/farshid_khani">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/instagram.svg" height="40" width="40" alt="Instagram" />
+  <a style="text-decoration: none; margin: 0 6px;" href="https://t.me/farshid_khani">
+    <img src="https://img.icons8.com/color/48/telegram-app--v1.png" height="40" alt="Telegram" />
   </a>
-  <a href="https://instagram.com/farshid_.khani">
+  <a style="text-decoration: none; margin: 0 6px;" href="https://instagram.com/farshid_.khani">
     <img src="https://skillicons.dev/icons?i=instagram" height="40" alt="Instagram" />
   </a>
 </p>
