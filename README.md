@@ -1,92 +1,141 @@
+
 <div align="center">
-  <img src="./github-banner-dark.png" alt='Farshid "Nikolas" Ghilich Khani Banner' width="100%" />
+  <img src="./github-banner-dark.png" alt="Farshid Nikolas Ghilich Khani Banner" width="100%" />
 </div>
 
 <h1 align="center">Hi 👋, I'm Farshid "Nikolas" Ghilich Khani</h1>
-<h3 align="center">Fullstack Engineer & AI Automation Specialist from Iran 🇮🇷</h3>
+
+<h3 align="center">
+Fullstack Engineer • AI Automation Specialist • React & FastAPI Developer
+</h3>
+
+<p align="center">
+  <a href="https://github.com/farshidghilich">
+    <img src="https://komarev.com/ghpvc/?username=farshidghilich&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Fullstack+Engineer;AI+Automation+Developer;React+%7C+Next.js+%7C+FastAPI;Building+Smart+Systems+with+AI" />
+</p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 💼 Currently building AI-driven web applications at **Paya AI Services** (2023–Present),  
-  integrating speech-to-text, NLP systems and automation pipelines into real products.  
-- 🚀 5+ years of professional experience with **React, Next.js, TypeScript, FastAPI**  
-- 🤖 Passionate about **AI automation**, data-driven apps and smart internal tools  
-- 🧩 Experienced in **Scrum teams**, **Jira**, **GitHub Actions** and **CI/CD pipelines**  
-- 🎯 Currently levelling up my **backend skills** with NestJS, PostgreSQL and Go to go deeper into full-stack engineering  
-- 🌍 Based in **Tehran, Iran** — open to remote collaboration  
+- 💼 Building AI-powered web applications at **Paya AI Services**
+- 🚀 5+ years of experience with **React, Next.js, TypeScript & FastAPI**
+- 🤖 Passionate about **AI automation**, internal tools and scalable systems
+- ⚙️ Experienced with **CI/CD**, **GitHub Actions**, **Docker** and agile workflows
+- 🎯 Currently learning **Go**, **NestJS** and advanced backend architecture
+- 🌍 Based in **Tehran, Iran** — open to remote opportunities
 
 ---
 
-### 🧠 Tech Stack
+# 🧠 Tech Stack
 
-**Frontend**
+## Frontend
+
 <p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite,redux" />
 </p>
 
-**Backend & API**
+## Backend & Database
+
 <p>
   <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,postgresql,prisma" />
 </p>
 
-**AI & Automation**
+## AI & Automation
+
 <p>
   <img src="https://skillicons.dev/icons?i=docker,githubactions" />
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/openai.svg" width="40" height="40" alt="OpenAI" />
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/n8n.svg" width="40" height="40" alt="n8n" />
+  <img src="https://cdn.simpleicons.org/openai/white" width="40" height="40" alt="OpenAI" />
+  <img src="https://cdn.simpleicons.org/n8n/ea4b71" width="40" height="40" alt="n8n" />
 </p>
 
-**Tools & DevOps**
+## DevOps & Tools
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vercel,railway,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,linux,vscode,vercel,railway" />
 </p>
 
 ---
 
-### 🚀 Featured Projects
+# 🚀 Featured Projects
 
 | Project | Description | Stack |
-|--------|-------------|-------|
-| **Smart Sprint Reporter** | AI-assisted sprint reporting and summary dashboard (Slack integration) | Next.js · FastAPI · OpenAI · n8n |
-| **AI Task Board** | Real-time Kanban board with intelligent task prioritisation | Next.js · Socket.io · LangChain |
-| **Prompt Runner API** | Microservice for running structured prompts over HTTP | FastAPI · Python · OpenAI |
-| **Bus Ticketing Platform** | Intercity bus booking system for a road-transport organisation | React · Node.js · REST |
-| **Municipality Service App** | Citizen services and request management portal | React · PostgreSQL · REST |
+|----------|-------------|-------|
+| **Smart Sprint Reporter** | AI-powered sprint reporting dashboard with Slack integration | Next.js · FastAPI · OpenAI · n8n |
+| **AI Task Board** | Real-time Kanban board with intelligent prioritisation | Next.js · Socket.io · LangChain |
+| **Prompt Runner API** | Structured prompt execution microservice | FastAPI · Python · OpenAI |
+| **Bus Ticketing Platform** | Intercity transportation booking system | React · Node.js · REST API |
+| **Municipality Service App** | Citizen request and service management platform | React · PostgreSQL · REST |
 
 ---
 
-### 📊 GitHub Stats
+# 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=farshidghilich&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=farshidghilich&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=farshidghilich&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
+  />
+
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=farshidghilich&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+  />
+
+</p>
+
+<p align="center">
+
+  <img
+    src="https://streak-stats.demolab.com?user=farshidghilich&theme=tokyonight&hide_border=true"
+  />
+
 </p>
 
 ---
 
-### 🌐 Connect with Me
+# 🏆 GitHub Trophies
 
 <p align="center">
-  <a style="text-decoration: none; margin: 0 6px;" href="mailto:farshidghilich.paya@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" />
-  </a>
-  <a style="text-decoration: none; margin: 0 6px;" href="https://linkedin.com/in/farshid-ghlich-khani">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
-  </a>
-  <a style="text-decoration: none; margin: 0 6px;" href="https://github.com/farshidghilich">
-    <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
-  </a>
-  <a style="text-decoration: none; margin: 0 6px;" href="https://t.me/farshid_khani">
-    <img src="https://img.icons8.com/color/48/telegram-app--v1.png" height="40" alt="Telegram" />
-  </a>
-  <a style="text-decoration: none; margin: 0 6px;" href="https://instagram.com/farshid_.khani">
-    <img src="https://skillicons.dev/icons?i=instagram" height="40" alt="Instagram" />
-  </a>
+  <img src="https://github-profile-trophy.vercel.app/?username=farshidghilich&theme=tokyonight&no-frame=true&row=1&column=7" />
 </p>
-
 
 ---
 
-⭐ <em>"Building smarter systems, not just bigger codebases."</em>
+# 🌐 Connect With Me
+
+<p align="center">
+
+  <a href="mailto:farshidghilich.paya@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="40" />
+  </a>
+
+  <a href="https://linkedin.com/in/farshid-ghilich-khani">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
+  </a>
+
+  <a href="https://github.com/farshidghilich">
+    <img src="https://skillicons.dev/icons?i=github" height="40" />
+  </a>
+
+  <a href="https://t.me/farshid_khani">
+    <img src="https://img.icons8.com/color/48/telegram-app--v1.png" height="40" />
+  </a>
+
+  <a href="https://instagram.com/farshid_.khani">
+    <img src="https://skillicons.dev/icons?i=instagram" height="40" />
+  </a>
+
+</p>
+
+---
+
+<p align="center">
+  ⭐ <i>"Building smarter systems, not just bigger codebases."</i>
+</p>
